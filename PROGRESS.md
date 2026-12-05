@@ -39,3 +39,10 @@ Next milestone: compare all six pages at five sizes, verify RTL and existing con
 - ESLint passed. The Vite production build passed without a chunk-size warning. Compatible dependency updates brought the npm audit to zero reported advisories. The repository provides no automated test or TypeScript script.
 - Files: theme-aware shared sections, Home hero and testimonials, About overview and mission copy, header and footer, Contact controls, production build configuration, dependency lock and README.
 - The production output can be published on a static host with a route fallback. The form validates locally and clears the fields. The reference provides no delivery service, policy URLs, social profile URLs, or map destination.
+
+## Published verification
+
+- GitHub branch: `mui-migration`. Verified milestone commits: `df5f695` (audit and checklist), `7eb5867` (theme and navigation), `c53ba8e` (pages and enquiry form), and `c3444fa` (visual and production refinements).
+- A fresh clone from GitHub at `c3444fa` passed `npm ci`, `npm run lint`, `npm run build`, and `npm audit`.
+- The original reference checkout was clean. The existing local lockfile metadata changes remain in the workspace outside the migration commits.
+- Migration checklist: complete. The remaining deployment inputs are the host configuration and any production contact integration or destinations the school chooses to supply.
