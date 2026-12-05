@@ -1,5 +1,6 @@
 import { Box, Container, Stack } from "@mui/material";
 
+import { schoolWidth } from "../components/education/schoolStyles";
 import { ABOUT_COLORS } from "../components/about/aboutData";
 import { AboutOverview } from "../components/about/AboutOverview";
 import { AwardsSection } from "../components/about/AwardsSection";
@@ -13,14 +14,13 @@ export function About() {
       sx={{
         bgcolor: ABOUT_COLORS.page,
         color: ABOUT_COLORS.ink,
-        py: { xs: 3, md: 6 },
+        py: 8,
       }}
     >
       <Container
         maxWidth={false}
         sx={{
-          maxWidth: 1596,
-          px: { xs: 2, sm: 3, md: 4, lg: 5, xl: 8 },
+          ...schoolWidth,
           mx: "auto",
         }}
       >

@@ -1,6 +1,6 @@
 import { Box, Card, Container, Paper, Stack, Typography } from "@mui/material";
 
-import { cardGrid, originalImage, panel } from "./schoolStyles";
+import { cardGrid, originalImage, panel, schoolWidth } from "./schoolStyles";
 
 function Label({ children }) {
   return (
@@ -16,11 +16,9 @@ function Label({ children }) {
 export function SchoolPage({ children }) {
   return (
     <Container maxWidth={false} sx={{
-      maxWidth: { sm: 640, md: 768, lg: 1024, xl: 1280 },
-      "@media (min-width: 1536px)": { maxWidth: 1536 },
-      px: { xs: 2, md: 4, lg: 5, xl: 20 }, py: { xs: 5, md: 7 },
+      ...schoolWidth, py: 8,
     }}>
-      <Stack spacing={{ xs: 8, md: 12 }}>{children}</Stack>
+      <Stack spacing={{ xs: 8, md: 14 }}>{children}</Stack>
     </Container>
   );
 }
@@ -28,26 +26,29 @@ export function SchoolPage({ children }) {
 export function PageIntro({ label, title, description, children, id }) {
   return (
     <Paper component="section" id={id} elevation={0} sx={{
-      ...panel, position: "relative", overflow: "hidden", p: { xs: 3, md: 5, xl: 8 },
-      pt: { xs: 9, md: 8, xl: 10 },
+      ...panel, position: "relative", overflow: "hidden", p: { xs: 4, md: 8 },
     }}>
       <Box component="img" alt="" src={originalImage("Abstract Design.svg")} sx={{
         position: "absolute", insetBlockStart: 0, insetInlineStart: 0,
-        width: { xs: 100, md: 150 }, pointerEvents: "none",
+        width: { xs: 112, lg: 160 }, pointerEvents: "none",
       }} />
       <Box sx={{
         position: "relative", display: "grid",
-        gridTemplateColumns: { xs: "1fr", md: "minmax(0, 1fr) minmax(0, 1.1fr)" },
-        gap: { xs: 3, md: 5 }, alignItems: "center",
+        gridTemplateColumns: { xs: "1fr", [label ? "md" : "lg"]: "repeat(2, minmax(0, 1fr))" },
+        gap: { xs: 4, xl: 5 }, alignItems: "center",
       }}>
         <Stack spacing={2}>
-          <Label>{label}</Label>
-          <Typography variant="h1" sx={{ fontSize: { xs: 32, sm: 38, md: 44, xl: 48 }, lineHeight: 1.15 }}>
+          {label && <Label>{label}</Label>}
+          <Typography variant="h1" sx={{
+            fontSize: label ? { xs: 30, sm: 36, xl: 48 } : { xs: 36, md: 48 },
+            fontWeight: 700, lineHeight: 1.25,
+            ...(label ? {} : { mt: 4, marginInlineEnd: { lg: "100px" } }),
+          }}>
             {title}
           </Typography>
         </Stack>
         <Stack spacing={3}>
-          <Typography color="text.secondary" sx={{ fontSize: { xs: 16, xl: 18 } }}>
+          <Typography color="text.secondary" sx={{ fontSize: { xs: 14, sm: 16, xl: 18 }, lineHeight: 1.65 }}>
             {description}
           </Typography>
           {children}

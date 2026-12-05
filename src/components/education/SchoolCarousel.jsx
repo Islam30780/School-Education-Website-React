@@ -31,7 +31,7 @@ export function SchoolCarousel({ label, items, renderItem, breakpoints }) {
         breakpoints={breakpoints}
         a11y={{ prevSlideMessage: "Previous slide", nextSlideMessage: "Next slide" }}
       >
-        {items.map((item) => <SwiperSlide key={item.title}>{renderItem(item)}</SwiperSlide>)}
+        {items.map((item) => <SwiperSlide key={item.id ?? item.title}>{renderItem(item)}</SwiperSlide>)}
       </Swiper>
     </Box>
   );

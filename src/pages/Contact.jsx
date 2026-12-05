@@ -6,6 +6,7 @@ import PhoneOutlined from "@mui/icons-material/PhoneOutlined";
 import ScheduleOutlined from "@mui/icons-material/ScheduleOutlined";
 import { PageIntro, SchoolPage, SchoolSection } from "../components/education/SchoolSections";
 import { panel } from "../components/education/schoolStyles";
+import { SocialIcons } from "../components/layout/SocialIcons";
 import { contactOverview, studentInformation } from "../data/contact";
 
 const contactMethods = [
@@ -26,14 +27,19 @@ const fields = [
 
 function ContactMethods() {
   return (
-    <Box sx={{ display: "grid", gap: 1.5, gridTemplateColumns: { xs: "1fr", xl: "repeat(2, minmax(0, 1fr))" } }}>
+    <Box sx={{ display: "grid", gap: 2, gridTemplateColumns: { xs: "1fr", xl: "repeat(2, minmax(0, 1fr))" } }}>
       {contactMethods.map(([label, Icon, href]) => (
         <Stack key={label} direction="row" spacing={1.5} sx={{ alignItems: "center",
-          border: 2, borderColor: "divider", borderRadius: "10px", p: 1.5, minWidth: 0,
+          border: 2, borderColor: "divider", borderRadius: "10px", p: 2, minWidth: 0,
         }}>
-          <Icon aria-hidden="true" fontSize="small" sx={{ flexShrink: 0 }} />
+          <Box sx={{
+            width: 40, height: 40, flexShrink: 0, display: "grid", placeItems: "center",
+            bgcolor: "background.soft", border: 2, borderColor: "divider", borderRadius: 1,
+          }}>
+            <Icon aria-hidden="true" fontSize="small" />
+          </Box>
           {href ? (
-            <Link href={href} color="text.primary" sx={{ overflowWrap: "anywhere" }}>{label}</Link>
+            <Link href={href} color="text.primary" underline="hover" variant="body2" sx={{ overflowWrap: "anywhere" }}>{label}</Link>
           ) : <Typography variant="body2">{label}</Typography>}
         </Stack>
       ))}
@@ -97,6 +103,7 @@ function EnquiryForm() {
               error={Boolean(errors[field.name])} helperText={errors[field.name]} />
           ))}
           <TextField id="program" name="program" label="Program of Interest" select fullWidth
+            slotProps={{ select: { displayEmpty: true }, inputLabel: { shrink: true } }}
             value={program} onChange={(event) => { setProgram(event.target.value); setSubmitted(false); }}>
             <MenuItem value="">Select Program</MenuItem>
             {programs.map((item) => <MenuItem key={item} value={item}>{item}</MenuItem>)}
@@ -123,6 +130,7 @@ export function Contact() {
       <SchoolSection {...studentInformation} id="student-information" sx={{
         bgcolor: "background.soft", p: { xs: 1, md: 3 }, borderRadius: 1,
       }}>
+        <SocialIcons sx={{ justifyContent: "center" }} iconSx={{ width: { xs: 68, sm: 96 } }} />
         <EnquiryForm />
       </SchoolSection>
     </SchoolPage>

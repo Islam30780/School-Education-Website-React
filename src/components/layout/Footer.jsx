@@ -1,21 +1,18 @@
-import Facebook from "@mui/icons-material/Facebook";
-import LinkedIn from "@mui/icons-material/LinkedIn";
 import LocationOnOutlinedIcon from "@mui/icons-material/LocationOnOutlined";
 import EmailOutlinedIcon from "@mui/icons-material/EmailOutlined";
 import PhoneOutlinedIcon from "@mui/icons-material/PhoneOutlined";
-import Twitter from "@mui/icons-material/Twitter";
 import logoFooter from "../../assets/icons/logo_Footer.svg";
 import {
   Box,
   Button,
   Divider,
-  IconButton,
   Link,
   Paper,
   Stack,
   Typography,
 } from "@mui/material";
 import { Link as RouterLink } from "react-router-dom";
+import { SocialIcons } from "./SocialIcons";
 
 const contactDetails = [
   {
@@ -69,24 +66,6 @@ const footerNavigation = [
 ];
 
 const policyLinks = ["Terms of Service", "Privacy Policy", "Cookie Policy"];
-
-const socialLinks = [
-  {
-    label: "Facebook",
-    icon: Facebook,
-    href: "#",
-  },
-  {
-    label: "Twitter",
-    icon: Twitter,
-    href: "#",
-  },
-  {
-    label: "LinkedIn",
-    icon: LinkedIn,
-    href: "#",
-  },
-];
 
 export function Footer() {
   return (
@@ -298,51 +277,14 @@ export function Footer() {
               }
             >
               {policyLinks.map((link) => (
-                <Link
-                  key={link}
-                  href="#"
-                  variant="body2"
-                  underline="none"
-                  sx={{
-                    color: "text.secondary",
-                    whiteSpace: "nowrap",
-
-                    "&:hover": {
-                      color: "primary.main",
-                    },
-                  }}
-                >
+                <Typography key={link} variant="body2" sx={{ color: "text.secondary" }}>
                   {link}
-                </Link>
+                </Typography>
               ))}
             </Stack>
 
             {/* Social */}
-            <Stack direction="row" spacing={1}>
-              {socialLinks.map(({ label, icon: Icon, href }) => (
-                <IconButton
-                  key={label}
-                  component="a"
-                  href={href}
-                  aria-label={label}
-                  sx={{
-                    width: "56px",
-                    height: "56px",
-                    border: "2px solid",
-                    borderColor: "divider",
-                    borderRadius: "8px",
-                    bgcolor: "primary.main",
-                    color: "text.primary",
-
-                    "&:hover": {
-                      bgcolor: "secondary.main",
-                    },
-                  }}
-                >
-                  <Icon sx={{ fontSize: "24px" }} />
-                </IconButton>
-              ))}
-            </Stack>
+            <SocialIcons />
           </Stack>
 
           <Divider

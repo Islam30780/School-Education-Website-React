@@ -47,7 +47,7 @@ export default function Navbar() {
         fullWidth
         sx={{
           py: 2, mb: 2, textAlign: "center", bgcolor: "background.soft", color: "text.primary",
-          fontSize: { xs: 14, sm: 18, md: 20 }, border: 2, borderColor: "divider",
+          fontSize: { xs: 14, sm: 18, md: 20 }, fontWeight: 500, lineHeight: 1.4, border: 2, borderColor: "divider",
           borderRadius: "14px", boxShadow: "4px 4px #262626",
           "&:hover": { bgcolor: "secondary.main" },
         }}
@@ -61,12 +61,14 @@ export default function Navbar() {
         <Toolbar disableGutters sx={{ justifyContent: "space-between" }}>
           <Box component={Link} to="/" onClick={() => setMobileOpen(false)} sx={{
             display: "flex", alignItems: "center", gap: 1.5, alignSelf: "stretch",
-            px: { xs: 2, xl: 3 }, py: { xs: 1.5, lg: 2.5 }, bgcolor: "primary.main",
+            px: { xs: 3, lg: 2, xl: 3 }, py: 2.5, minHeight: 84, bgcolor: "primary.main",
             color: "primary.contrastText", borderInlineEnd: { lg: "2px solid" },
             borderColor: "divider",
           }}>
-            <Box component="img" src={logo} alt="" sx={{ width: { xs: 34, xl: 44 } }} />
-            <Typography sx={{ fontWeight: 800, fontSize: { xs: 18, xl: 20 } }}>
+            <Box sx={{ width: 44, display: "grid", placeItems: "center" }}>
+              <Box component="img" src={logo} alt="" sx={{ width: 30 }} />
+            </Box>
+            <Typography sx={{ fontWeight: 800, fontSize: { xs: 20, lg: 18, xl: 20 } }}>
               Little Learners
             </Typography>
           </Box>
@@ -76,8 +78,8 @@ export default function Navbar() {
             {navItems.map(([label, path]) => (
               <Button key={path} component={NavLink} to={path} end sx={{
                 borderInlineStart: "2px solid", borderColor: "divider", borderRadius: 0,
-                px: { lg: 1.35, xl: 2.5 }, py: 2, fontSize: { lg: 16, xl: 18 },
-                color: path === "/contact" ? "primary.contrastText" : "text.primary",
+                px: { lg: 1.35, xl: 3 }, py: 2, fontSize: { lg: 16, xl: 18 },
+                fontWeight: 500, color: path === "/contact" ? "primary.contrastText" : "text.primary",
                 bgcolor: path === "/contact" ? "primary.main" : "transparent",
                 "&:hover": { bgcolor: "secondary.main", color: "text.primary" },
               }}>

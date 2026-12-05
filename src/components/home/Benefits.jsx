@@ -68,7 +68,7 @@ export function Benefits() {
             py: 1,
             border: "2px solid",
             borderColor: "text.primary",
-            backgroundColor: "#FFF7ED",
+            backgroundColor: "background.soft",
             borderRadius: "10px",
           }}
         >
@@ -97,7 +97,7 @@ export function Benefits() {
           }}
         >
           <Typography
-            component="h2"
+            variant="h2"
             sx={{
               textAlign: "center",
               fontSize: {
@@ -136,7 +136,7 @@ export function Benefits() {
           {benefits.map((benefit) => (
             <Grid
               key={benefit.title}
-              size={{ xs: 12, md: 6, xl: 4 }}
+              size={{ xs: 12, md: 6, lg: 4 }}
             >
               <Box
                 sx={{

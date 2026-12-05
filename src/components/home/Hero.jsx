@@ -1,5 +1,7 @@
 import { Box, Container, Grid, Typography } from "@mui/material";
 
+import { schoolWidth } from "../education/schoolStyles";
+
 import heroImage from "../../assets/icons/hero.png";
 import abstractDesign from "../../assets/icons/Abstract Design.png";
 
@@ -9,7 +11,7 @@ export function Hero() {
     <Container
       maxWidth={false}
       sx={{
-        px: { xs: 2, md: 4, xl: 20 },
+        ...schoolWidth,
         py: { xs: 5, md: 7 },
       }}
     >
@@ -85,7 +87,7 @@ export function Hero() {
             gap: 2,
             textAlign: {
               xs: "center",
-              lg: "left",
+              lg: "start",
             },
           }}
         >
@@ -103,14 +105,14 @@ export function Hero() {
 
           {/* Main Heading */}
           <Typography
-            component="h1"
+            variant="h1"
             sx={{
               fontSize: {
                 xs: "2.25rem",
                 md: "3rem",
               },
               fontWeight: 700,
-              lineHeight: 1.2,
+              lineHeight: 1.25,
             }}
           >
             Where Young Minds Blossom and{" "}

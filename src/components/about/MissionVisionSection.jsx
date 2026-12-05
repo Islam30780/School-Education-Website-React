@@ -7,14 +7,14 @@ const missionVisionItems = [
     title: "Mission",
     icon: MissionIcon,
     description:
-      "Our mission is to provide a nurturing and inspiring learning environment where every child can explore, discover, and develop a lifelong love of learning.",
+      "At Little Learners Academy, our mission is to inspire a passion for learning and empower young minds to become confident, compassionate, and creative individuals. We strive to create a safe and inclusive space where children thrive academically, socially, and emotionally, setting the stage for a successful educational journey.",
     animation: "fade-right",
   },
   {
     title: "Vision",
     icon: VisionIcon,
     description:
-      "Our vision is to empower every child with the knowledge, confidence, and creativity needed to grow, succeed, and make a positive impact on the world.",
+      "Our vision is to be a beacon of educational excellence, where children are encouraged to explore, discover, and express their unique talents. We aim to foster a generation of lifelong learners equipped with critical thinking, empathy, and a deep appreciation for diversity.",
     animation: "fade-left",
   },
 ];
@@ -23,9 +23,6 @@ export function AboutMissionVision() {
   return (
     <Box
       component="section"
-      sx={{
-        py: { xs: 5, md: 8 },
-      }}
     >
       {/* Section Heading */}
       <Stack
@@ -49,7 +46,7 @@ export function AboutMissionVision() {
               color: "text.primary",
             }}
           >
-            Our Purpose
+            Mission & Visions
           </Typography>
         </Box>
 
@@ -63,7 +60,7 @@ export function AboutMissionVision() {
             color: "text.primary",
           }}
         >
-          Our Mission & Vision
+          Our Mission & Visions
         </Typography>
 
         <Typography
@@ -75,8 +72,7 @@ export function AboutMissionVision() {
             color: "text.secondary",
           }}
         >
-          We believe every child deserves an education that inspires curiosity,
-          builds confidence, and creates opportunities for a brighter future.
+          We are here to provide a nurturing and inclusive environment where young minds can thrive, fostering a love for learning and personal growth.
         </Typography>
       </Stack>
 

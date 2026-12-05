@@ -29,3 +29,13 @@ Next milestone: build the four missing pages and wire section links.
 - Files: router, layout, pages, shared education components, page data, reference images and existing MUI layout adjustments.
 
 Next milestone: compare all six pages at five sizes, verify RTL and existing controls, and address the dependency advisories and build size.
+
+## Visual comparison and release verification
+
+- Page milestone `c53ba8e` was pushed and verified on GitHub.
+- Compared all six original pages and production MUI pages at 375, 768, 1024, 1440 and 1920 pixels in Chrome. Captured 30 screenshot pairs. All target pages fit the viewport and decoded their images. There were no target console warnings or errors in the final comparison.
+- Verified mobile and desktop navigation, deep links, FAQ and awards controls, desktop and mobile gallery layouts, category filters, subject navigation, testimonial pagination and touch swiping, fee tables, dark-theme persistence, form validation and reset, and fallback navigation.
+- Verified Arabic input, document direction, MUI Select and Swiper RTL in Chrome at 375 and 1440 pixels. The English reference contains no Arabic translation.
+- ESLint passed. The Vite production build passed without a chunk-size warning. Compatible dependency updates brought the npm audit to zero reported advisories. The repository provides no automated test or TypeScript script.
+- Files: theme-aware shared sections, Home hero and testimonials, About overview and mission copy, header and footer, Contact controls, production build configuration, dependency lock and README.
+- The production output can be published on a static host with a route fallback. The form validates locally and clears the fields. The reference provides no delivery service, policy URLs, social profile URLs, or map destination.

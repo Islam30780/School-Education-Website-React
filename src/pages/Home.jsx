@@ -8,7 +8,7 @@ export function Home() {
     <>
       <div id="home"><Hero /></div>
       <div id="benefits"><Benefits /></div>
-      <div id="testimonials"><Testimonials /></div>
+      <Testimonials />
       <div id="faq"><FrequentlyAskedQuestions /></div>
       <div id="pages"><NavigatePages /></div>
     </>
