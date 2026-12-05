@@ -7,15 +7,7 @@ import { Academics } from "../pages/Academics";
 import { Admissions } from "../pages/Admissions";
 import { StudentLife } from "../pages/StudentLife";
 import { Contact } from "../pages/Contact";
-
-const legacyPaths = {
-  "/index.html": "/",
-  "/About_Page.html": "/about",
-  "/Academics Page.html": "/academics",
-  "/Admission_page.html": "/admissions",
-  "/Student Life Page.html": "/student-life",
-  "/contact_us.html": "/contact",
-};
+import { legacyPaths } from "./legacyPaths";
 
 export default function AppRoutes() {
   return (

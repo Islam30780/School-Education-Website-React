@@ -46,3 +46,8 @@ Next milestone: compare all six pages at five sizes, verify RTL and existing con
 - A fresh clone from GitHub at `c3444fa` passed `npm ci`, `npm run lint`, `npm run build`, and `npm audit`.
 - The original reference checkout was clean. The existing local lockfile metadata changes remain in the workspace outside the migration commits.
 - Migration checklist: complete. The remaining deployment inputs are the host configuration and any production contact integration or destinations the school chooses to supply.
+
+## Render deployment
+
+- Render reported the first deploy from `mui-migration` live. All six current routes returned HTTP 200, and Chrome-compatible Edge rendered Academics when opened directly.
+- Render served 404 for the old `.html` addresses through its catch-all rewrite. The build now publishes matching entry files for those addresses. ESLint, the production build, and the generated HTML comparison passed locally.
