@@ -75,10 +75,8 @@ export function AwardsSection() {
 
       <Stack
         direction="row"
-        alignItems="center"
-        justifyContent="space-between"
         spacing={2}
-        sx={{ mt: 4 }}
+        sx={{ alignItems: "center", justifyContent: "space-between", mt: 4 }}
       >
         <Typography
           sx={{

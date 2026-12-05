@@ -23,9 +23,7 @@ export function AboutSectionHeading({
     <Stack
       data-aos="fade-up"
       spacing={1.5}
-      alignItems="center"
-      textAlign="center"
-      sx={{
+      sx={{ alignItems: "center", textAlign: "center",
         mx: "auto",
         width: "100%",
         maxWidth: compact ? 920 : 1100,
@@ -116,8 +114,7 @@ export function MissionVisionCard({
       >
         <Stack
           direction="row"
-          alignItems="center"
-          justifyContent="space-between"
+          sx={{ alignItems: "center", justifyContent: "space-between" }}
           spacing={2}
         >
           <Typography
@@ -294,7 +291,7 @@ export function AboutTeacherCard({
         <Stack
           direction="row"
           spacing={1.5}
-          alignItems="center"
+          sx={{ alignItems: "center" }}
         >
           <Avatar
             src={teacher.image}

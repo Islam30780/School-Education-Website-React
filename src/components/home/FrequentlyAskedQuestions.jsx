@@ -92,9 +92,8 @@ export function FrequentlyAskedQuestions() {
       {/* Header */}
       <Stack
         component="header"
-        alignItems="center"
         spacing={2.375}
-        sx={{
+        sx={{ alignItems: "center",
           width: "100%",
           mx: "auto",
           maxWidth: "992px",

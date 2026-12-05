@@ -68,9 +68,8 @@ export const Testimonials = () => {
         >
             <Stack
                 component="header"
-                alignItems="center"
                 spacing="19px"
-                sx={{
+                sx={{ alignItems: "center",
                     px: {
                         xs: 2,
                         sm: 8,
@@ -128,7 +127,7 @@ export const Testimonials = () => {
             <Stack
                 component="nav"
                 direction="row"
-                alignItems="center"
+                sx={{ alignItems: "center" }}
                 spacing={{
                     xs: 1,
                     md: "50px",
@@ -200,7 +199,7 @@ export const Testimonials = () => {
                                     },
                                 }}
                             >
-                                <Stack alignItems="center" spacing="12px" width="100%">
+                                <Stack sx={{ alignItems: "center", width: "100%" }} spacing="12px">
                                     <Avatar
                                         src={testimonial.image}
                                         alt={testimonial.name}

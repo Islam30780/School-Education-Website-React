@@ -30,9 +30,7 @@ export function AboutMissionVision() {
       {/* Section Heading */}
       <Stack
         spacing={2}
-        alignItems="center"
-        textAlign="center"
-        sx={{ mb: { xs: 4, md: 6 } }}
+        sx={{ alignItems: "center", textAlign: "center", mb: { xs: 4, md: 6 } }}
       >
         <Box
           sx={{

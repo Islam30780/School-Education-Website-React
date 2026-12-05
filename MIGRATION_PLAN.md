@@ -8,12 +8,12 @@ The HTML and Tailwind reference is pinned to `1699c47`. The React and MUI baseli
 - [x] Confirm the target already uses MUI and has no Tailwind build dependency. Preserve the existing Home and About components.
 - [x] Match the reference palette and typography, restore persistent light and dark modes, and configure Arabic typography and RTL support.
 - [x] Restore the shared header, admissions banner and theme controls. Fix baseline footer lint.
-- [ ] Wire footer section links with the complete routes.
+- [x] Wire footer section links with the complete routes.
 - [ ] Verify Home hero, benefits, testimonials, FAQ and page cards. Restore missing interactions and original section anchors.
 - [ ] Verify About overview, mission and vision, awards, history and team. Check images, links, responsive layout and animations.
-- [ ] Complete Academics overview, special features, subjects and five gallery categories with original images and carousel controls.
-- [ ] Complete Admissions overview, six application steps and both fee tables.
-- [ ] Complete Student Life overview, extracurricular activities, six events and student support cards.
-- [ ] Complete Contact overview, contact information and student enquiry form. Match validation and local acknowledgement.
+- [x] Complete Academics overview, special features, subjects and five gallery categories with original images and carousel controls.
+- [x] Complete Admissions overview, six application steps and both fee tables.
+- [x] Complete the Student Life overview, original benefits, six events and recognitions.
+- [x] Complete Contact overview, contact information and student enquiry form. Match validation and local acknowledgement.
 - [ ] Run lint, production build and available tests. Verify navigation, forms, assets, controls and layout in a browser at 375, 768, 1024, 1440 and 1920 pixels. Compare against the original.
 - [ ] Document verification and publish the verified milestones to the target branch.

@@ -19,3 +19,13 @@ Next milestone: restore shared navigation and theme, then complete the education
 - Files: `index.html`, package manifests, theme, entry point, navbar, footer and About components.
 
 Next milestone: build the four missing pages and wire section links.
+
+## Educational pages and enquiry form
+
+- Shared theme commit `7eb5867` was pushed and verified on GitHub.
+- Added Academics, Admissions, Student Life and Contact to the existing React layout. Migrated the original section copy, 45 reference image assets, gallery groups, fee amounts and enquiry fields.
+- Wired footer anchors and previous HTML paths. Restored shared scroll animations and fixed MUI 9 layout warnings in existing components.
+- Lint and production build passed. Chrome verified all six page headings, subject and room navigation, gallery categories, fee tables, invalid and valid enquiry submissions, reset and section navigation.
+- Files: router, layout, pages, shared education components, page data, reference images and existing MUI layout adjustments.
+
+Next milestone: compare all six pages at five sizes, verify RTL and existing controls, and address the dependency advisories and build size.

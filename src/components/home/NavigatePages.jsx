@@ -33,10 +33,9 @@ function DecorativeDivider() {
   return (
     <Stack
       aria-hidden="true"
-      alignItems="center"
       direction="row"
       spacing={0.75}
-      sx={{ width: "100%" }}
+      sx={{ alignItems: "center", width: "100%" }}
     >
       <Box
         sx={{
@@ -120,12 +119,11 @@ function NavigationCard({ description, title, path }) {
     >
       <Stack
         spacing={{ xs: 3, md: "30px", xl: "50px" }}
-        alignItems="center"
+        sx={{ alignItems: "center" }}
       >
         <Stack
           spacing={{ xs: 2, md: "30px" }}
-          alignItems="center"
-          sx={{ width: "100%" }}
+          sx={{ alignItems: "center", width: "100%" }}
         >
           <Typography
             component="h2"
@@ -227,9 +225,8 @@ export function NavigatePages() {
     >
       <Stack
         component="header"
-        alignItems="center"
         spacing={{ xs: 1.5, md: 1, xl: 1 }}
-        sx={{
+        sx={{ alignItems: "center",
           width: "100%",
           px: { xs: 2, md: 12, xl: "300px" },
         }}

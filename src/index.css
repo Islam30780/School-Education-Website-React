@@ -20,3 +20,11 @@ img {
   max-width: 100%;
   display: block;
 }
+[id] {
+  scroll-margin-top: 1rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  [data-aos] { opacity: 1 !important; transform: none !important; transition: none !important; }
+}

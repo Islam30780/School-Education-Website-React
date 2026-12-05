@@ -28,7 +28,7 @@ icon: EmailOutlinedIcon  },
 icon: PhoneOutlinedIcon  },
   {
     label: "Somewhere in the World",
-    href: "#location",
+    to: "/contact#contact-information",
     icon: LocationOnOutlinedIcon,
   },
 ];
@@ -45,25 +45,25 @@ const footerNavigation = [
   {
     title: "About Us",
     links: [
-      { label: "Our Mission", path: "/about" },
-      { label: "Our Vision", path: "/about" },
-      { label: "Awards and Recognitions", path: "/about" },
-      { label: "History", path: "/about" },
-      { label: "Teachers", path: "/about" },
+      { label: "Our Mission", path: "/about#mission-vision" },
+      { label: "Our Vision", path: "/about#mission-vision" },
+      { label: "Awards and Recognitions", path: "/about#awards" },
+      { label: "History", path: "/about#history" },
+      { label: "Teachers", path: "/about#team" },
     ],
   },
   {
     title: "Academics",
     links: [
-      { label: "Special Features", path: "/academics" },
-      { label: "Gallery", path: "/academics" },
+      { label: "Special Features", path: "/academics#special-features" },
+      { label: "Gallery", path: "/academics#gallery" },
     ],
   },
   {
     title: "Contact Us",
     links: [
-      { label: "Information", path: "/contact" },
-      { label: "Map & Direction", path: "/contact" },
+      { label: "Information", path: "/contact#contact-information" },
+      { label: "Map & Direction", path: "/contact#contact-information" },
     ],
   },
 ];
@@ -112,7 +112,7 @@ export function Footer() {
         <Stack
           direction={{ xs: "column", xl: "row" }}
           spacing={{ xs: 6, lg: 10 }}
-          alignItems="flex-start"
+          sx={{ alignItems: "flex-start" }}
         >
           {/* Brand + Contact */}
           <Stack
@@ -127,8 +127,7 @@ export function Footer() {
               <Stack
                 direction="row"
                 spacing={1}
-                alignItems="center"
-                sx={{ minHeight: "50px" }}
+                sx={{ alignItems: "center", minHeight: "50px" }}
               >
                 <Box
                   sx={{
@@ -178,11 +177,12 @@ export function Footer() {
               component="address"
               sx={{ fontStyle: "normal" }}
             >
-              {contactDetails.map(({ label, href, icon: Icon }) => (
+              {contactDetails.map(({ label, href, to, icon: Icon }) => (
                 <Button
                   key={label}
-                  component="a"
+                  component={to ? RouterLink : "a"}
                   href={href}
+                  to={to}
                   variant="text"
                   disableRipple
                   sx={{
@@ -271,7 +271,7 @@ export function Footer() {
         </Stack>
 
         {/* Bottom */}
-        <Stack spacing="30px" alignItems="center">
+        <Stack spacing="30px" sx={{ alignItems: "center" }}>
           <Divider
             sx={{
               width: "100%",
@@ -282,16 +282,13 @@ export function Footer() {
           <Stack
             direction={{ xs: "column", sm: "row" }}
             spacing={3}
-            alignItems={{ xs: "flex-start", sm: "center" }}
-            justifyContent="space-between"
-            sx={{ width: "100%" }}
+            sx={{ alignItems: { xs: "flex-start", sm: "center" }, justifyContent: "space-between", width: "100%" }}
           >
             {/* Policies */}
             <Stack
               direction="row"
               spacing={2}
-              alignItems="center"
-              flexWrap="wrap"
+              sx={{ alignItems: "center", flexWrap: "wrap" }}
               divider={
                 <Divider
                   orientation="vertical"

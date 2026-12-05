@@ -16,7 +16,7 @@ export function Hero() {
       <Grid
         container
         spacing={{ xs: 5, lg: 7 }}
-        alignItems="center"
+        sx={{ alignItems: "center" }}
       >
         {/* Hero Image */}
         <Grid
@@ -156,7 +156,7 @@ export function Hero() {
               border: "2px solid",
               borderColor: "text.primary",
               borderRadius: "10px",
-              backgroundColor: "#FFF7ED",
+              backgroundColor: "background.soft",
               boxShadow: "4px 4px 0 #fdba74",
             }}
           >

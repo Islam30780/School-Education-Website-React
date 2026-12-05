@@ -6,11 +6,11 @@ import { NavigatePages } from "../components/home/NavigatePages";
 export function Home() {
   return (
     <>
-      <Hero />
-      <Benefits />
-      <Testimonials />
-      <FrequentlyAskedQuestions />
-      <NavigatePages />
+      <div id="home"><Hero /></div>
+      <div id="benefits"><Benefits /></div>
+      <div id="testimonials"><Testimonials /></div>
+      <div id="faq"><FrequentlyAskedQuestions /></div>
+      <div id="pages"><NavigatePages /></div>
     </>
   );
 }
