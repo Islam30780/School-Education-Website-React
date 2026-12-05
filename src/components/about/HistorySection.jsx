@@ -88,11 +88,11 @@ export function HistorySection() {
                 <Typography
                   component="span"
                   sx={{
-                    fontFamily: "Raleway, Arial, sans-serif",
+                    fontFamily: "Raleway, Noto Sans Arabic, Arial, sans-serif",
                     fontSize: { xs: 30, md: 40, lg: 48 },
                     fontWeight: 800,
                     lineHeight: 1,
-                    color: "#1A1A1A",
+                    color: "text.primary",
                   }}
                 >
                   {item.year}
@@ -103,11 +103,11 @@ export function HistorySection() {
                 <Typography
                   component="h3"
                   sx={{
-                    fontFamily: "Raleway, Arial, sans-serif",
+                    fontFamily: "Raleway, Noto Sans Arabic, Arial, sans-serif",
                     fontSize: { xs: 20, md: 24 },
                     fontWeight: 800,
                     mb: 1,
-                    color: "#1A1A1A",
+                    color: "text.primary",
                   }}
                 >
                   {item.title}
@@ -115,7 +115,7 @@ export function HistorySection() {
 
                 <Typography
                   sx={{
-                    fontFamily: "Outfit, Arial, sans-serif",
+                    fontFamily: "Outfit, Noto Sans Arabic, Arial, sans-serif",
                     fontSize: { xs: 14, md: 17 },
                     lineHeight: 1.6,
                     color: ABOUT_COLORS.text,

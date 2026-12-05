@@ -44,7 +44,7 @@ export function AboutSectionHeading({
       >
         <Typography
           sx={{
-            fontFamily: "Outfit, Arial, sans-serif",
+            fontFamily: "Outfit, Noto Sans Arabic, Arial, sans-serif",
             fontSize: { xs: 13, md: 16 },
             fontWeight: 500,
           }}
@@ -57,8 +57,8 @@ export function AboutSectionHeading({
         id={id}
         component="h2"
         sx={{
-          color: "#1A1A1A",
-          fontFamily: "Raleway, Arial, sans-serif",
+          color: "text.primary",
+          fontFamily: "Raleway, Noto Sans Arabic, Arial, sans-serif",
           fontSize: {
             xs: 30,
             sm: 38,
@@ -77,7 +77,7 @@ export function AboutSectionHeading({
         <Typography
           sx={{
             color: ABOUT_COLORS.text,
-            fontFamily: "Outfit, Arial, sans-serif",
+            fontFamily: "Outfit, Noto Sans Arabic, Arial, sans-serif",
             fontSize: { xs: 15, md: 18 },
             lineHeight: 1.6,
             maxWidth: 1040,
@@ -123,10 +123,10 @@ export function MissionVisionCard({
           <Typography
             component="h3"
             sx={{
-              fontFamily: "Raleway, Arial, sans-serif",
+              fontFamily: "Raleway, Noto Sans Arabic, Arial, sans-serif",
               fontSize: { xs: 27, md: 38, lg: 46 },
               fontWeight: 800,
-              color: "#1A1A1A",
+              color: "text.primary",
             }}
           >
             {title}
@@ -168,7 +168,7 @@ export function MissionVisionCard({
 
         <Typography
           sx={{
-            fontFamily: "Outfit, Arial, sans-serif",
+            fontFamily: "Outfit, Noto Sans Arabic, Arial, sans-serif",
             color: ABOUT_COLORS.text,
             fontSize: { xs: 15, md: 18 },
             lineHeight: 1.6,
@@ -247,11 +247,11 @@ export function AboutAwardCard({
           <Typography
             component="h3"
             sx={{
-              fontFamily: "Raleway, Arial, sans-serif",
+              fontFamily: "Raleway, Noto Sans Arabic, Arial, sans-serif",
               fontSize: { xs: 21, md: 25 },
               lineHeight: 1.3,
               fontWeight: 800,
-              color: "#1A1A1A",
+              color: "text.primary",
             }}
           >
             {award.title}
@@ -259,7 +259,7 @@ export function AboutAwardCard({
 
           <Typography
             sx={{
-              fontFamily: "Outfit, Arial, sans-serif",
+              fontFamily: "Outfit, Noto Sans Arabic, Arial, sans-serif",
               color: ABOUT_COLORS.muted,
               fontSize: { xs: 14, md: 17 },
               lineHeight: 1.55,
@@ -308,7 +308,7 @@ export function AboutTeacherCard({
               color: ABOUT_COLORS.ink,
               border: `2px solid ${ABOUT_COLORS.ink}`,
               borderRadius: "10px",
-              fontFamily: "Raleway, Arial, sans-serif",
+              fontFamily: "Raleway, Noto Sans Arabic, Arial, sans-serif",
               fontWeight: 800,
             }}
           >
@@ -319,7 +319,7 @@ export function AboutTeacherCard({
             component="h3"
             sx={{
               flex: 1,
-              fontFamily: "Raleway, Arial, sans-serif",
+              fontFamily: "Raleway, Noto Sans Arabic, Arial, sans-serif",
               fontSize: { xs: 17, sm: 20, md: 25 },
               lineHeight: 1.3,
               fontWeight: 800,
@@ -374,7 +374,7 @@ export function AboutTeacherCard({
         >
           <Typography
             sx={{
-              fontFamily: "Outfit, Arial, sans-serif",
+              fontFamily: "Outfit, Noto Sans Arabic, Arial, sans-serif",
               fontSize: { xs: 13, md: 15 },
               lineHeight: 1.55,
               color: ABOUT_COLORS.text,
@@ -392,7 +392,7 @@ export function AboutTeacherCard({
 
           <Typography
             sx={{
-              fontFamily: "Outfit, Arial, sans-serif",
+              fontFamily: "Outfit, Noto Sans Arabic, Arial, sans-serif",
               fontSize: { xs: 13, md: 15 },
               lineHeight: 1.55,
               color: ABOUT_COLORS.text,

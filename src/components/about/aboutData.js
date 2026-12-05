@@ -1,32 +1,32 @@
-import NAEYCIcon from "../../assets/icons/NAEYC.svg";
+import NAEYCIcon from "../../assets/icons/naeyc.svg";
 import BroadcastIcon from "../../assets/icons/broadcast.svg";
 import ElectricityIcon from "../../assets/icons/electricity.svg";
-const IMAGE_BASE = "/images";
+const IMAGE_BASE = import.meta.env.BASE_URL + "images";
+import MissionIcon from "../../assets/icons/mission.svg";
+import VisionIcon from "../../assets/icons/vision.svg";
 const ICONS_BASE = `${IMAGE_BASE}/icons`;
 const TEACHERS_BASE = `${IMAGE_BASE}/teachers`;
 
 // ألوان التصميم
 export const ABOUT_COLORS = {
-  page: "#FFF5F0",
-  white: "#FFFFFF",
-  ink: "#262626",
-  text: "#333333",
-  muted: "#4C4C4D",
-  peach: "#FFDECC",
-  orange: "#FF8D4D",
+  page: "var(--mui-palette-background-default)",
+  white: "var(--mui-palette-background-paper)",
+  ink: "var(--mui-palette-divider)",
+  text: "var(--mui-palette-text-primary)",
+  muted: "var(--mui-palette-text-secondary)",
+  peach: "var(--mui-palette-secondary-main)",
+  orange: "var(--mui-palette-primary-main)",
 };
 
 // الزخرفة الرئيسية
 // المسار حسب الملف الموجود عندك داخل public/images/about
 export const ABSTRACT_DESIGN =
-  "/images/about/Abstract%20Design%20(4).svg";
+  IMAGE_BASE + "/about/Abstract%20Design%20(4).svg";
 
 // أيقونات الرسالة والرؤية والبريد
-export const MISSION_ICON =
-  `${ICONS_BASE}/mission.svg`;
+export const MISSION_ICON = MissionIcon;
 
-export const VISION_ICON =
-  `${ICONS_BASE}/vision.svg`;
+export const VISION_ICON = VisionIcon;
 
 export const EMAIL_ICON =
   `${ICONS_BASE}/email.svg`;

@@ -82,10 +82,10 @@ export function AwardsSection() {
       >
         <Typography
           sx={{
-            fontFamily: "Raleway, Arial, sans-serif",
+            fontFamily: "Raleway, Noto Sans Arabic, Arial, sans-serif",
             fontWeight: 800,
             fontSize: { xs: 17, md: 22 },
-            color: "#1A1A1A",
+            color: "text.primary",
           }}
         >
           8 More Awards

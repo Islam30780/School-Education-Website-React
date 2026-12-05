@@ -8,8 +8,8 @@ export function AboutOverview() {
       sx={{
         position: "relative",
         overflow: "hidden",
-        bgcolor: "#FFFFFF",
-        border: "2px solid #262626",
+        bgcolor: "background.paper",
+        border: "2px solid var(--mui-palette-divider)",
         borderRadius: "12px",
         boxShadow: "6px 6px 0px 2px #1E1E1E",
         p: { xs: 3, sm: 4, md: 6, lg: 8 },
@@ -18,7 +18,7 @@ export function AboutOverview() {
       {/* Abstract Design */}
       <Box
         component="img"
-        src="/images/about/Abstract%20Design%20(4).svg"
+        src={import.meta.env.BASE_URL + "images/about/Abstract%20Design%20(4).svg"}
         alt=""
         aria-hidden="true"
         onError={(event) => {
@@ -52,8 +52,8 @@ export function AboutOverview() {
           <Box
             sx={{
               alignSelf: "flex-start",
-              bgcolor: "#FFFFFF",
-              border: "2px solid #262626",
+              bgcolor: "background.paper",
+              border: "2px solid var(--mui-palette-divider)",
               borderRadius: "8px",
               px: 2.5,
               py: 1,
@@ -61,7 +61,7 @@ export function AboutOverview() {
           >
             <Typography
               sx={{
-                fontFamily: "Outfit, Arial, sans-serif",
+                fontFamily: "Outfit, Noto Sans Arabic, Arial, sans-serif",
                 fontSize: { xs: 13, md: 16 },
                 fontWeight: 500,
               }}
@@ -73,11 +73,11 @@ export function AboutOverview() {
           <Typography
             component="h1"
             sx={{
-              fontFamily: "Raleway, Arial, sans-serif",
+              fontFamily: "Raleway, Noto Sans Arabic, Arial, sans-serif",
               fontSize: { xs: 30, sm: 38, md: 48 },
               fontWeight: 800,
               lineHeight: 1.2,
-              color: "#1A1A1A",
+              color: "text.primary",
             }}
           >
             Welcome to Little Learners Academy
@@ -87,10 +87,10 @@ export function AboutOverview() {
         {/* Description */}
         <Typography
           sx={{
-            fontFamily: "Outfit, Arial, sans-serif",
+            fontFamily: "Outfit, Noto Sans Arabic, Arial, sans-serif",
             fontSize: { xs: 15, md: 18 },
             lineHeight: 1.6,
-            color: "#333333",
+            color: "text.primary",
           }}
         >
           A leading kinder garden school dedicated to providing a

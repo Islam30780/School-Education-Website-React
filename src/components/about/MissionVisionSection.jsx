@@ -36,8 +36,8 @@ export function AboutMissionVision() {
       >
         <Box
           sx={{
-            bgcolor: "#FFFFFF",
-            border: "2px solid #262626",
+            bgcolor: "background.paper",
+            border: "2px solid var(--mui-palette-divider)",
             borderRadius: "8px",
             px: 2.5,
             py: 1,
@@ -45,10 +45,10 @@ export function AboutMissionVision() {
         >
           <Typography
             sx={{
-              fontFamily: "Outfit, Arial, sans-serif",
+              fontFamily: "Outfit, Noto Sans Arabic, Arial, sans-serif",
               fontSize: 15,
               fontWeight: 500,
-              color: "#262626",
+              color: "text.primary",
             }}
           >
             Our Purpose
@@ -58,11 +58,11 @@ export function AboutMissionVision() {
         <Typography
           component="h2"
           sx={{
-            fontFamily: "Raleway, Arial, sans-serif",
+            fontFamily: "Raleway, Noto Sans Arabic, Arial, sans-serif",
             fontSize: { xs: 28, sm: 36, md: 44 },
             fontWeight: 800,
             lineHeight: 1.2,
-            color: "#1A1A1A",
+            color: "text.primary",
           }}
         >
           Our Mission & Vision
@@ -71,10 +71,10 @@ export function AboutMissionVision() {
         <Typography
           sx={{
             maxWidth: 750,
-            fontFamily: "Outfit, Arial, sans-serif",
+            fontFamily: "Outfit, Noto Sans Arabic, Arial, sans-serif",
             fontSize: { xs: 15, md: 17 },
             lineHeight: 1.7,
-            color: "#4A4A4A",
+            color: "text.secondary",
           }}
         >
           We believe every child deserves an education that inspires curiosity,
@@ -100,8 +100,8 @@ export function AboutMissionVision() {
             elevation={0}
             sx={{
               p: { xs: 3, sm: 4, md: 5 },
-              bgcolor: "#FFFFFF",
-              border: "2px solid #262626",
+              bgcolor: "background.paper",
+              border: "2px solid var(--mui-palette-divider)",
               borderRadius: "12px",
               boxShadow: "6px 6px 0px 2px #1E1E1E",
               overflow: "visible",
@@ -120,8 +120,8 @@ export function AboutMissionVision() {
                   display: "flex",
                   alignItems: "center",
                   justifyContent: "center",
-                  bgcolor: "#FFDECC",
-                  border: "2px solid #262626",
+                  bgcolor: "secondary.main",
+                  border: "2px solid var(--mui-palette-divider)",
                   borderRadius: "10px",
                 }}
               >
@@ -141,10 +141,10 @@ export function AboutMissionVision() {
               <Typography
                 component="h3"
                 sx={{
-                  fontFamily: "Raleway, Arial, sans-serif",
+                  fontFamily: "Raleway, Noto Sans Arabic, Arial, sans-serif",
                   fontSize: { xs: 24, md: 30 },
                   fontWeight: 800,
-                  color: "#1A1A1A",
+                  color: "text.primary",
                 }}
               >
                 Our {item.title}
@@ -153,10 +153,10 @@ export function AboutMissionVision() {
               {/* Description */}
               <Typography
                 sx={{
-                  fontFamily: "Outfit, Arial, sans-serif",
+                  fontFamily: "Outfit, Noto Sans Arabic, Arial, sans-serif",
                   fontSize: { xs: 15, md: 17 },
                   lineHeight: 1.8,
-                  color: "#4A4A4A",
+                  color: "text.secondary",
                 }}
               >
                 {item.description}

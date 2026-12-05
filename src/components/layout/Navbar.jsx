@@ -1,369 +1,119 @@
 import { useState } from "react";
-
 import {
-  AppBar,
-  Toolbar,
-  Box,
-  Typography,
-  Button,
-  IconButton,
-  Collapse,
-  List,
-  ListItem,
-  ListItemButton,
-  ListItemText,
+  AppBar, Box, Button, Collapse, IconButton, List, ListItem, ListItemButton,
+  Toolbar, Typography,
 } from "@mui/material";
-
+import { useColorScheme } from "@mui/material/styles";
+import CloseIcon from "@mui/icons-material/Close";
 import MenuIcon from "@mui/icons-material/Menu";
-
-import { Link } from "react-router-dom";
+import { Link, NavLink } from "react-router-dom";
+import logo from "../../assets/icons/school-logo.png";
 
 const navItems = [
-  {
-    label: "Home",
-    path: "/",
-  },
-  {
-    label: "About Us",
-    path: "/about",
-  },
-  {
-    label: "Academics",
-    path: "/academics",
-  },
-  {
-    label: "Admissions",
-    path: "/admissions",
-  },
-  {
-    label: "Student Life",
-    path: "/student-life",
-  },
-  {
-    label: "Contact",
-    path: "/contact",
-  },
+  ["Home", "/"],
+  ["About Us", "/about"],
+  ["Academics", "/academics"],
+  ["Admissions", "/admissions"],
+  ["Student Life", "/student-life"],
+  ["Contact", "/contact"],
 ];
 
-const Navbar = () => {
-  const [mobileOpen, setMobileOpen] = useState(false);
-
-  const handleDrawerToggle = () => {
-    setMobileOpen((prev) => !prev);
-  };
+function ThemeButton({ sx }) {
+  const { mode, setMode } = useColorScheme();
 
   return (
-    <>
-      {/* =========================
-          Admission Banner
-      ========================== */}
-
-      <Box
-        sx={{
-          px: {
-            xs: 2,
-            md: 4,
-          },
-
-          pt: 2,
-        }}
-      >
-        <Box
-          sx={{
-            py: 1.5,
-
-            textAlign: "center",
-
-            backgroundColor: "primary.main",
-
-            color: "text.primary",
-
-            border: "2px solid",
-
-            borderColor: "text.primary",
-
-            borderRadius: "14px",
-
-            boxShadow: "4px 4px 0 #262626",
-          }}
-        >
-          <Typography
-            sx={{
-              fontWeight: 600,
-
-              fontSize: {
-                xs: "0.85rem",
-                sm: "0.95rem",
-                md: "1rem",
-              },
-            }}
-          >
-            Admission is Open, Grab your seat now
-          </Typography>
-        </Box>
-      </Box>
-
-      {/* =========================
-          Navbar
-      ========================== */}
-
-      <Box
-        sx={{
-          px: {
-            xs: 2,
-            md: 4,
-          },
-
-          py: 2,
-        }}
-      >
-        <AppBar
-          position="static"
-          elevation={0}
-          sx={{
-            backgroundColor: "background.paper",
-
-            color: "text.primary",
-
-            border: "2px solid",
-
-            borderColor: "text.primary",
-
-            borderRadius: "18px",
-
-            boxShadow: "6px 6px 0 #262626",
-
-            overflow: "hidden",
-          }}
-        >
-          <Toolbar
-            sx={{
-              minHeight: {
-                xs: 64,
-                md: 70,
-              },
-
-              px: {
-                xs: 1.5,
-                md: 0,
-              },
-            }}
-          >
-            {/* =========================
-                Logo
-            ========================== */}
-            <Box
-              component={Link}
-              to="/"
-              sx={{
-                display: "flex",
-                alignItems: "center",
-
-                px: { xs: 2, md: 3 },
-                py: 2,
-
-                backgroundColor: "primary.main",
-
-                color: "text.primary",
-
-                textDecoration: "none",
-
-                flexGrow: { xs: 1, md: 0 },
-
-                "&:hover": {
-                  backgroundColor: "secondary.main",
-                },
-              }}
-            >
-              <Typography
-                sx={{
-                  fontWeight: 800,
-
-                  fontSize: {
-                    xs: "1rem",
-                    sm: "1.1rem",
-                    md: "1.2rem",
-                  },
-                }}
-              >
-                Little Learners
-              </Typography>
-            </Box>
-
-            {/* =========================
-                Desktop Navigation
-            ========================== */}
-
-            <Box
-              sx={{
-                display: {
-                  xs: "none",
-                  md: "flex",
-                },
-
-                alignItems: "center",
-
-                ml: "auto",
-              }}
-            >
-              {navItems.map((item) => (
-                <Button
-                  key={item.path}
-                  component={Link}
-                  to={item.path}
-                  sx={{
-                    px: 2,
-
-                    color: "text.primary",
-
-                    borderLeft: "2px solid",
-
-                    borderColor: "divider",
-
-                    borderRadius: 0,
-
-                    textTransform: "none",
-
-                    fontSize: "1rem",
-
-                    "&:hover": {
-                      backgroundColor: "primary.main",
-                    },
-                  }}
-                >
-                  {item.label}
-                </Button>
-              ))}
-
-              {/* Theme Button */}
-
-              <Button
-                sx={{
-                  mx: 1,
-
-                  color: "text.primary",
-
-                  border: "2px solid",
-
-                  borderColor: "text.primary",
-
-                  borderRadius: "10px",
-
-                  textTransform: "none",
-
-                  "&:hover": {
-                    backgroundColor: "primary.main",
-                  },
-                }}
-              >
-                Theme
-              </Button>
-            </Box>
-
-            {/* =========================
-                Mobile Menu Button
-            ========================== */}
-
-            <IconButton
-              onClick={handleDrawerToggle}
-              aria-label="open menu"
-              sx={{
-                display: {
-                  xs: "flex",
-                  md: "none",
-                },
-
-                color: "text.primary",
-
-                border: "2px solid",
-
-                borderColor: "text.primary",
-
-                borderRadius: "10px",
-
-                "&:hover": {
-                  backgroundColor: "primary.main",
-                },
-              }}
-            >
-              <MenuIcon />
-            </IconButton>
-          </Toolbar>
-        </AppBar>
-      </Box>
-
-      {/* =========================
-          Mobile Drawer
-      ========================== */}
-
-      {/* Mobile Menu */}
-<Collapse in={mobileOpen} timeout={350}>
-  <Box
-    sx={{
-      mx: { xs: 2, md: 4 },
-      mb: 2,
-      backgroundColor: "background.paper",
-      border: "2px solid",
-      borderColor: "text.primary",
-      borderRadius: "14px",
-      boxShadow: "5px 5px 0 #262626",
-      overflow: "hidden",
-    }}
-  >
-    <List sx={{ py: 1 }}>
-      {navItems.map((item) => (
-        <ListItem key={item.path} disablePadding>
-          <ListItemButton
-            component={Link}
-            to={item.path}
-            onClick={handleDrawerToggle}
-            sx={{
-              px: 3,
-              py: 1.5,
-              color: "text.primary",
-              borderBottom: "1px solid",
-              borderColor: "divider",
-
-              "&:hover": {
-                backgroundColor: "primary.main",
-              },
-            }}
-          >
-           <ListItemText
-  primary={
-    <Typography fontWeight={600}>
-      {item.label}
-    </Typography>
-  }
-/>
-          </ListItemButton>
-        </ListItem>
-      ))}
-
-      <ListItem>
-        <Button
-          fullWidth
-          sx={{
-            py: 1.2,
-            color: "text.primary",
-            border: "2px solid",
-            borderColor: "text.primary",
-            borderRadius: "10px",
-            textTransform: "none",
-
-            "&:hover": {
-              backgroundColor: "primary.main",
-            },
-          }}
-        >
-          Theme
-        </Button>
-      </ListItem>
-    </List>
-  </Box>
-</Collapse>
-    </>
+    <Button
+      onClick={() => setMode(mode === "dark" ? "light" : "dark")}
+      aria-pressed={mode === "dark"}
+      aria-label="Dark theme"
+      sx={{
+        bgcolor: "background.soft", color: "text.primary", border: 2,
+        borderColor: "divider", "&:hover": { bgcolor: "secondary.main" }, ...sx,
+      }}
+    >
+      Theme
+    </Button>
   );
-};
+}
 
-export default Navbar;
+export default function Navbar() {
+  const [mobileOpen, setMobileOpen] = useState(false);
+
+  return (
+    <Box component="header" sx={{ maxWidth: 1440, mx: "auto", px: { xs: 2, md: 4, lg: 6 }, py: 2.5 }}>
+      <Button
+        component={Link}
+        to="/admissions"
+        fullWidth
+        sx={{
+          py: 2, mb: 2, textAlign: "center", bgcolor: "background.soft", color: "text.primary",
+          fontSize: { xs: 14, sm: 18, md: 20 }, border: 2, borderColor: "divider",
+          borderRadius: "14px", boxShadow: "4px 4px #262626",
+          "&:hover": { bgcolor: "secondary.main" },
+        }}
+      >
+        Admission is Open, Grab your seat now
+      </Button>
+      <AppBar position="static" elevation={0} sx={{
+        bgcolor: "background.paper", color: "text.primary", border: 2, borderColor: "divider",
+        borderRadius: "18px", boxShadow: "6px 6px #262626", overflow: "hidden",
+      }}>
+        <Toolbar disableGutters sx={{ justifyContent: "space-between" }}>
+          <Box component={Link} to="/" onClick={() => setMobileOpen(false)} sx={{
+            display: "flex", alignItems: "center", gap: 1.5, alignSelf: "stretch",
+            px: { xs: 2, xl: 3 }, py: { xs: 1.5, lg: 2.5 }, bgcolor: "primary.main",
+            color: "primary.contrastText", borderInlineEnd: { lg: "2px solid" },
+            borderColor: "divider",
+          }}>
+            <Box component="img" src={logo} alt="" sx={{ width: { xs: 34, xl: 44 } }} />
+            <Typography sx={{ fontWeight: 800, fontSize: { xs: 18, xl: 20 } }}>
+              Little Learners
+            </Typography>
+          </Box>
+          <Box component="nav" aria-label="Main navigation" sx={{
+            display: { xs: "none", lg: "flex" }, alignItems: "stretch",
+          }}>
+            {navItems.map(([label, path]) => (
+              <Button key={path} component={NavLink} to={path} end sx={{
+                borderInlineStart: "2px solid", borderColor: "divider", borderRadius: 0,
+                px: { lg: 1.35, xl: 2.5 }, py: 2, fontSize: { lg: 16, xl: 18 },
+                color: path === "/contact" ? "primary.contrastText" : "text.primary",
+                bgcolor: path === "/contact" ? "primary.main" : "transparent",
+                "&:hover": { bgcolor: "secondary.main", color: "text.primary" },
+              }}>
+                {label}
+              </Button>
+            ))}
+            <ThemeButton sx={{ mx: 1.5, my: 0.75, px: { lg: 1.5, xl: 2.5 } }} />
+          </Box>
+          <IconButton
+            onClick={() => setMobileOpen((open) => !open)}
+            aria-label={mobileOpen ? "Close menu" : "Open menu"}
+            aria-expanded={mobileOpen}
+            aria-controls="mobile-navigation"
+            sx={{ display: { lg: "none" }, mx: 1.5, color: "text.primary" }}
+          >
+            {mobileOpen ? <CloseIcon /> : <MenuIcon />}
+          </IconButton>
+        </Toolbar>
+        <Collapse in={mobileOpen} sx={{ display: { lg: "none" } }}>
+          <List id="mobile-navigation" component="nav" aria-label="Mobile navigation" disablePadding sx={{
+            borderTop: 2, borderColor: "divider",
+          }}>
+            {navItems.map(([label, path]) => (
+              <ListItem key={path} disablePadding>
+                <ListItemButton component={NavLink} to={path} end onClick={() => setMobileOpen(false)} sx={{
+                  px: 3, py: 1.5, borderBottom: 1, borderColor: "divider",
+                  "&[aria-current=page]": { bgcolor: "background.soft" },
+                }}>
+                  {label}
+                </ListItemButton>
+              </ListItem>
+            ))}
+            <ListItem><ThemeButton sx={{ width: "100%" }} /></ListItem>
+          </List>
+        </Collapse>
+      </AppBar>
+    </Box>
+  );
+}

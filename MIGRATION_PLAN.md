@@ -6,8 +6,9 @@ The HTML and Tailwind reference is pinned to `1699c47`. The React and MUI baseli
 
 - [x] Audit the six reference pages, shared assets, behaviors, colors and fonts. Establish `mui-migration` from the current target history.
 - [x] Confirm the target already uses MUI and has no Tailwind build dependency. Preserve the existing Home and About components.
-- [ ] Match the reference palette and typography, restore persistent light and dark modes, and configure Arabic typography and RTL support.
-- [ ] Complete shared navigation, admissions banner, theme controls and section links. Fix the unused footer import that fails baseline lint.
+- [x] Match the reference palette and typography, restore persistent light and dark modes, and configure Arabic typography and RTL support.
+- [x] Restore the shared header, admissions banner and theme controls. Fix baseline footer lint.
+- [ ] Wire footer section links with the complete routes.
 - [ ] Verify Home hero, benefits, testimonials, FAQ and page cards. Restore missing interactions and original section anchors.
 - [ ] Verify About overview, mission and vision, awards, history and team. Check images, links, responsive layout and animations.
 - [ ] Complete Academics overview, special features, subjects and five gallery categories with original images and carousel controls.

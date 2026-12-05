@@ -1,7 +1,7 @@
-import DiamondOutlined from "@mui/icons-material/DiamondOutlined";
 import Facebook from "@mui/icons-material/Facebook";
 import LinkedIn from "@mui/icons-material/LinkedIn";
-import LocationOnOutlinedIcon from "@mui/icons-material/LocationOnOutlined";import EmailOutlinedIcon from "@mui/icons-material/EmailOutlined";
+import LocationOnOutlinedIcon from "@mui/icons-material/LocationOnOutlined";
+import EmailOutlinedIcon from "@mui/icons-material/EmailOutlined";
 import PhoneOutlinedIcon from "@mui/icons-material/PhoneOutlined";
 import Twitter from "@mui/icons-material/Twitter";
 import logoFooter from "../../assets/icons/logo_Footer.svg";
@@ -101,7 +101,7 @@ export function Footer() {
         border: "2px solid",
         borderColor: "divider",
         borderRadius: "12px",
-        px: { xs: 3, sm: 6, lg: "113px" },
+        px: { xs: 3, sm: 6, xl: "7%" },
         pt: { xs: 6, sm: 10, lg: "100px" },
         pb: 5,
         mt: { xs: 6, md: 10 },
@@ -110,7 +110,7 @@ export function Footer() {
       <Stack spacing={{ xs: 6, lg: "50px" }}>
         {/* Top */}
         <Stack
-          direction={{ xs: "column", lg: "row" }}
+          direction={{ xs: "column", xl: "row" }}
           spacing={{ xs: 6, lg: 10 }}
           alignItems="flex-start"
         >
@@ -119,7 +119,7 @@ export function Footer() {
             component="section"
             spacing="50px"
             sx={{
-              width: { xs: "100%", lg: "519px" },
+              width: { xs: "100%", xl: "30%" },
               flexShrink: 0,
             }}
           >

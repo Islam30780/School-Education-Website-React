@@ -10,3 +10,12 @@
 - A push dry run accepted `mui-migration`. The published branch will carry the verified milestone history.
 
 Next milestone: restore shared navigation and theme, then complete the educational pages and enquiry form.
+
+## Shared theme and navigation
+
+- Audit commit `df5f695` was pushed and verified on GitHub.
+- Applied the reference palette and fonts, persistent theme controls, Arabic font support, and the MUI RTL style processor. Updated the header, About theme colors and case-sensitive asset imports, and fixed footer lint.
+- Lint and production build passed. Chrome at 375px verified the mobile menu, About navigation and dark-mode persistence across reload. Wider comparisons and full Arabic layout checks are pending.
+- Files: `index.html`, package manifests, theme, entry point, navbar, footer and About components.
+
+Next milestone: build the four missing pages and wire section links.
